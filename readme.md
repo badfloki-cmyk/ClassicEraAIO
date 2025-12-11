@@ -341,33 +341,6 @@ Each class has additional settings specific to their rotation:
 4. **Enable**: Toggle the rotation on/off with the key binding or menu checkbox
 5. **Play**: The rotation will automatically adapt to your level, spec, and context
 
-## 🔧 Technical Details
-
-### API Integration
-- Full integration with Sylvanas API
-- Uses `spell_queue` for spell casting
-- Uses `buff_manager` for buff/debuff tracking
-- Uses `unit_helper` for enemy detection
-- Uses `spell_helper` for spell availability checking
-
-### Compatibility
-- **WoW Version**: Classic ERA (Patch 1.12)
-- **API Version**: Compatible with latest Sylvanas API
-- **Backward Compatibility**: Fallback logic for older API versions
-
-### Dependencies
-- `common/enums` - Class and power type enums
-- `common/modules/spell_queue` - Spell queue system
-- `common/utility/spell_helper` - Spell helper functions
-- `common/modules/buff_manager` - Buff/debuff management
-- `common/utility/unit_helper` - Unit helper functions
-- `common/utility/auto_attack_helper` - Auto attack management
-- `common/utility/control_panel_helper` - Control panel rendering
-- `common/color` - Color definitions
-- `common/wow_api_clone` - Group/raid detection (optional)
-- `common/izi_sdk` - Soul shard tracking (optional, Warlock)
-- `common/utility/inventory_helper` - Inventory management (optional)
-
 ## 📝 Changelog
 
 ### Version 2.0 (Current)
@@ -398,14 +371,6 @@ Each class has additional settings specific to their rotation:
 - Priority queue system
 - Advanced debug analytics
 
-## 📞 Support
-
-For issues, questions, or feature requests, please refer to the documentation files:
-- `IMPROVEMENTS.md` - Improvement suggestions
-- `FEASIBILITY_ANALYSIS.md` - API feasibility analysis
-- `MIGRATION_GUIDE.md` - Migration guide for updates
-- `CRITICAL_IMPROVEMENTS.md` - Critical improvements implemented
-- `COMPREHENSIVE_IMPROVEMENTS.md` - Comprehensive improvement list
 
 ## ⚠️ Important Notes
 
